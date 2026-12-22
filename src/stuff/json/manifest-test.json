@@ -1,0 +1,63 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://aperitiiif-presentation-api-store.s3.us-east-1.amazonaws.com/bibliopolitica/CSL00087/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "Letter from Cesar Caballero to Richard Chabrán, October 14, 1981",
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://aperitiiif-presentation-api-store.s3.us-east-1.amazonaws.com/canvas/bibliopolitica_CSL00087_CSL00087_001.json",
+          "@type": "sc:Canvas",
+          "label": "bibliopolitica_CSL00087_CSL00087_001",
+          "width": 4000,
+          "height": 5129,
+          "thumbnail": "https://d1lpjfxiiqsbru.cloudfront.net/iiif/2/bibliopolitica_CSL00087_CSL00087_001/square/250,/0/default.jpg",
+          "images": [
+            {
+              "@id": "https://aperitiiif-presentation-api-store.s3.us-east-1.amazonaws.com/annotation/bibliopolitica_CSL00087_CSL00087_001.json",
+              "@type": "oa:Annotation",
+              "on": "https://aperitiiif-presentation-api-store.s3.us-east-1.amazonaws.com/canvas/bibliopolitica_CSL00087_CSL00087_001.json",
+              "resource": {
+                "@id": "https://d1lpjfxiiqsbru.cloudfront.net/iiif/2/bibliopolitica_CSL00087_CSL00087_001/full/full/0/default.jpg",
+                "@type": "dcterms:Image",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://d1lpjfxiiqsbru.cloudfront.net/iiif/2/bibliopolitica_CSL00087_CSL00087_001"
+                },
+                "format": "image/tiff"
+              },
+              "motivation": "sc:painting"
+            }
+          ]
+        },
+        {
+          "@id": "https://aperitiiif-presentation-api-store.s3.us-east-1.amazonaws.com/canvas/bibliopolitica_CSL00087_CSL00087_002.json",
+          "@type": "sc:Canvas",
+          "label": "bibliopolitica_CSL00087_CSL00087_002",
+          "width": 4000,
+          "height": 5093,
+          "thumbnail": "https://d1lpjfxiiqsbru.cloudfront.net/iiif/2/bibliopolitica_CSL00087_CSL00087_002/square/250,/0/default.jpg",
+          "images": [
+            {
+              "@id": "https://aperitiiif-presentation-api-store.s3.us-east-1.amazonaws.com/annotation/bibliopolitica_CSL00087_CSL00087_002.json",
+              "@type": "oa:Annotation",
+              "on": "https://aperitiiif-presentation-api-store.s3.us-east-1.amazonaws.com/canvas/bibliopolitica_CSL00087_CSL00087_002.json",
+              "resource": {
+                "@id": "https://d1lpjfxiiqsbru.cloudfront.net/iiif/2/bibliopolitica_CSL00087_CSL00087_002/full/full/0/default.jpg",
+                "@type": "dcterms:Image",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://d1lpjfxiiqsbru.cloudfront.net/iiif/2/bibliopolitica_CSL00087_CSL00087_002"
+                },
+                "format": "image/tiff"
+              },
+              "motivation": "sc:painting"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
